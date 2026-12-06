@@ -1,0 +1,11 @@
+{
+  "name": "conv3x3_32x16_16x16_same_relu",
+  "dtype": "u8",
+  "input":   {"height": 16, "width": 16, "channels": 32, "scale": 0.02, "zero_point": 110},
+  "weights": {"kernel": [3, 3], "scale": 0.004, "zero_point": 128, "random": 7},
+  "bias":    {"random": 8},
+  "output":  {"channels": 16, "scale": 0.04, "zero_point": 0},
+  "stride": [1, 1],
+  "padding": "same",
+  "activation": "relu"
+}

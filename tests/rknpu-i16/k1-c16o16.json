@@ -1,0 +1,35 @@
+{
+ "name": "k1-c16o16",
+ "dtype": "i16",
+ "input": {
+  "height": 8,
+  "width": 8,
+  "channels": 16,
+  "scale": 1.0,
+  "zero_point": 0
+ },
+ "weights": {
+  "kernel": [
+   1,
+   1
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 16,
+  "scale": 14788.810979,
+  "zero_point": 0
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "valid",
+ "activation": "none",
+ "depthwise": false
+}

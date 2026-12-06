@@ -1,0 +1,35 @@
+{
+ "name": "k1-48x80-c96o24-bands",
+ "dtype": "i16",
+ "input": {
+  "height": 48,
+  "width": 80,
+  "channels": 96,
+  "scale": 1.0,
+  "zero_point": 16000
+ },
+ "weights": {
+  "kernel": [
+   1,
+   1
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 24,
+  "scale": 6037.5068,
+  "zero_point": 3840
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "valid",
+ "activation": "none",
+ "depthwise": false
+}

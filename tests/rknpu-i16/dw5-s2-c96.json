@@ -1,0 +1,35 @@
+{
+ "name": "dw5-s2-c96",
+ "dtype": "i16",
+ "input": {
+  "height": 24,
+  "width": 40,
+  "channels": 96,
+  "scale": 1.0,
+  "zero_point": -7
+ },
+ "weights": {
+  "kernel": [
+   5,
+   5
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 96,
+  "scale": 11832.505092,
+  "zero_point": -128
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  2,
+  2
+ ],
+ "padding": "same",
+ "activation": "none",
+ "depthwise": true
+}

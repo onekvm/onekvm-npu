@@ -1,0 +1,7 @@
+local-docs/
+build/
+*.o
+*.so
+/tests/conformance
+/tests/protocol-test
+__pycache__/

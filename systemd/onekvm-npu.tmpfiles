@@ -1,0 +1,3 @@
+# Models uploaded through extensions with the npu-models permission; the
+# daemon prefers them to the installed models of the same id.
+d /data/onekvm/npu-models 2770 root onekvm-npu -

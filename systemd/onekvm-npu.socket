@@ -1,0 +1,11 @@
+[Unit]
+Description=OneKVM NPU inference socket
+
+[Socket]
+ListenStream=/run/onekvm-npu.sock
+# Extensions granted the npu permission run with this group.
+SocketMode=0660
+SocketGroup=onekvm-npu
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,35 @@
+{
+ "name": "k1-c64o40-zp",
+ "dtype": "i16",
+ "input": {
+  "height": 12,
+  "width": 10,
+  "channels": 64,
+  "scale": 1.0,
+  "zero_point": -3000
+ },
+ "weights": {
+  "kernel": [
+   1,
+   1
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 40,
+  "scale": 7390.764719,
+  "zero_point": 1280
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "valid",
+ "activation": "none",
+ "depthwise": false
+}

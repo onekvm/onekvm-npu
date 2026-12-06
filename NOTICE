@@ -1,0 +1,36 @@
+onekvm-npu
+Copyright (c) 2026 OneKVM contributors
+
+Unless a file says otherwise, this repository is licensed under the MIT
+License (LICENSE). Each source file names its licence with an
+SPDX-License-Identifier line.
+
+Third-party portions
+--------------------
+
+The following files contain code transcribed from TensorFlow Lite
+(https://github.com/tensorflow/tensorflow, Copyright The TensorFlow Authors)
+and gemmlowp (https://github.com/google/gemmlowp, Copyright The Gemmlowp
+Authors), both licensed under the Apache License, Version 2.0. They were
+modified for OneKVM and are distributed under the Apache License, Version 2.0
+(LICENSES/Apache-2.0.txt):
+
+  backends/rknpu/cpu_ops.h
+  backends/rknpu/cpu_ops.cpp
+  backends/rknpu/reference.h
+  tools/rknpu-compile/graph_ref.cpp
+  tools/rknpu-compile/tflite.cpp
+
+The following files contain code ported from Mesa
+(https://gitlab.freedesktop.org/mesa/mesa, src/gallium/drivers/rocket,
+Copyright (c) 2024 Tomeu Vizoso) under the MIT License; the original notices
+are kept in each file:
+
+  tools/rknpu-compile/compiler.cpp
+  tools/rknpu-compile/registers.xml
+  tools/rknpu-compile/rknpu_registers.h (generated from registers.xml)
+
+include/onekvm/uapi/onekvm_rknpu.h is the user-space interface header of the
+OneKVM RV1106 NPU kernel driver and is licensed under GPL-2.0 WITH
+Linux-syscall-note (LICENSES/GPL-2.0.txt, LICENSES/Linux-syscall-note.txt),
+which allows programs of any licence to use it.

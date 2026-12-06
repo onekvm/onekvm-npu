@@ -1,0 +1,3 @@
+- 设备侧构建只走 `onekvm-distro`：`ONEKVM_DEBUG_WORKTREES=onekvm-npu make ONEKVM_MACHINE=<机型> build package onekvm-npu`。禁止树外交叉编译。
+- 改 ABI 头文件只能在结构体末尾追加字段并更新 `struct_size` 检查；改后端同时跑 `tests/conformance`。
+- 未经同意禁止 `git push`。流水账、下载的运行库与模型放 `local-docs/`（gitignore）。

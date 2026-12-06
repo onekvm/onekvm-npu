@@ -1,0 +1,35 @@
+{
+ "name": "dw3-96x160-c16-bands",
+ "dtype": "i16",
+ "input": {
+  "height": 96,
+  "width": 160,
+  "channels": 16,
+  "scale": 1.0,
+  "zero_point": -200
+ },
+ "weights": {
+  "kernel": [
+   3,
+   3
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 16,
+  "scale": 19720.235025,
+  "zero_point": 0
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "same",
+ "activation": "none",
+ "depthwise": true
+}

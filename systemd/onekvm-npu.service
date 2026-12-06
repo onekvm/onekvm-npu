@@ -1,0 +1,13 @@
+[Unit]
+Description=OneKVM NPU inference daemon
+Requires=onekvm-npu.socket
+After=onekvm-npu.socket
+
+[Service]
+# Started by onekvm-npu.socket; exits after 30 s without a connection and
+# releases its models and accelerator memory.
+ExecStart=/usr/bin/onekvm-npud
+Restart=no
+NoNewPrivileges=yes
+ProtectHome=yes
+PrivateTmp=yes

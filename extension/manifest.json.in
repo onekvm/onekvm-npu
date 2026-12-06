@@ -1,0 +1,51 @@
+{
+  "manifest_version": 1,
+  "id": "npu-runtime",
+  "i18n": {
+    "default": {
+      "name": "NPU Runtime",
+      "description": "Installs the NPU driver and inference service."
+    },
+    "zh": {
+      "name": "NPU 运行时",
+      "description": "安装 NPU 驱动和推理服务。"
+    },
+    "zh-TW": {
+      "name": "NPU 執行環境",
+      "description": "安裝 NPU 驅動程式和推論服務。"
+    }
+  },
+  "version": "@VERSION@",
+  "api_version": 2,
+  "architecture": "@ARCH@",
+  "kind": "environment",
+  "author": "OneKVM",
+  "permissions": [],
+  "capabilities": [],
+  "default_enabled": false,
+  "icon": {"source": "lucide", "name": "cpu"},
+  "methods": [
+    {
+      "name": "health",
+      "command": ["bin/onekvm-npu-runtime", "--health"],
+      "timeout_seconds": 5
+    }
+  ],
+  "settings_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "secret_fields": [],
+  "resource_limits": {
+    "memory_max": "4M",
+    "cpu_quota": "1%",
+    "tasks_max": 1,
+    "limit_nofile": 16
+  },
+  "healthcheck": {
+    "type": "exec",
+    "command": ["bin/onekvm-npu-runtime", "--health"],
+    "timeout_seconds": 5
+  }
+}

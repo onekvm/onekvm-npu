@@ -1,0 +1,35 @@
+{
+ "name": "dw3-c40",
+ "dtype": "i16",
+ "input": {
+  "height": 20,
+  "width": 16,
+  "channels": 40,
+  "scale": 1.0,
+  "zero_point": 1000
+ },
+ "weights": {
+  "kernel": [
+   3,
+   3
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 40,
+  "scale": 19720.235025,
+  "zero_point": 128
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "same",
+ "activation": "none",
+ "depthwise": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "conv1x1_16x16_8x8",
+  "dtype": "u8",
+  "input":   {"height": 8, "width": 8, "channels": 16, "scale": 0.0078125, "zero_point": 128},
+  "weights": {"kernel": [1, 1], "scale": 0.0125, "zero_point": 120, "random": 1},
+  "bias":    {"random": 2},
+  "output":  {"channels": 16, "scale": 0.05, "zero_point": 100},
+  "stride": [1, 1],
+  "padding": "valid",
+  "activation": "none"
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Health check only. The runtime is onekvm-npu (daemon and socket), the
+# machine's backend and the NPU kernel module, installed with this package.
+# It runs no resident service of its own.
+case "$1" in
+--health) test -x /usr/bin/onekvm-npud ;;
+*) exit 0 ;;
+esac

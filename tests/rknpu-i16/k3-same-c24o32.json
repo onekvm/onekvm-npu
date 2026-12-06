@@ -1,0 +1,35 @@
+{
+ "name": "k3-same-c24o32",
+ "dtype": "i16",
+ "input": {
+  "height": 16,
+  "width": 20,
+  "channels": 24,
+  "scale": 1.0,
+  "zero_point": 512
+ },
+ "weights": {
+  "kernel": [
+   3,
+   3
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 32,
+  "scale": 4013.113826,
+  "zero_point": -2560
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  1,
+  1
+ ],
+ "padding": "same",
+ "activation": "none",
+ "depthwise": false
+}

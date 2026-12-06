@@ -1,0 +1,35 @@
+{
+ "name": "k3-s2-c48o24-zpmin",
+ "dtype": "i16",
+ "input": {
+  "height": 24,
+  "width": 32,
+  "channels": 48,
+  "scale": 1.0,
+  "zero_point": -16000
+ },
+ "weights": {
+  "kernel": [
+   3,
+   3
+  ],
+  "scale": 1.0,
+  "zero_point": 0,
+  "random": 7
+ },
+ "output": {
+  "channels": 24,
+  "scale": 2837.7,
+  "zero_point": -16256
+ },
+ "bias": {
+  "random": 3
+ },
+ "stride": [
+  2,
+  2
+ ],
+ "padding": "same",
+ "activation": "none",
+ "depthwise": false
+}
